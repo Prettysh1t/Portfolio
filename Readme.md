@@ -26,7 +26,7 @@ Personal portfolio website showcasing:
 
 ## Live Website
 
-https://YOUR_USERNAME.github.io/anuj-portfolio/
+https://prettysh1t.github.io/Portfolio/
 
 ## Author
 
