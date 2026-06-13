@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Anuj Sharad Rotkar – Aspiring Data Analyst & ECE Engineer. IoT, Embedded Systems, Python, Data Analytics. Based in Mumbai." />
+  <meta name="keywords" content="Anuj Rotkar, Data Analyst, IoT, Embedded Systems, Python, ESP32, OpenWRT, Mumbai" />
+  <meta name="author" content="Anuj Sharad Rotkar" />
+  <meta property="og:title" content="Anuj Sharad Rotkar | Data Analyst & Engineer" />
+  <meta property="og:description" content="ECE Engineer building smart systems at the intersection of IoT, data, and design." />
+  <meta property="og:type" content="website" />
+  <title>Anuj Sharad Rotkar | Data Analyst & Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ LOADING SCREEN ░░ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-initials">ASR</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ░░ SCROLL PROGRESS ░░ -->
+  <div id="scroll-progress"></div>
+
+  <!-- ░░ NAVIGATION ░░ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Anuj<span class="accent">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#why-hire">Why Me</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="theme-toggle" aria-label="Toggle theme"><i class="fas fa-sun"></i></button>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certs</a>
+      <a href="#why-hire">Why Me</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="hero">
+    <canvas id="particle-canvas"></canvas>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge" data-aos="fade-down" data-aos-delay="200">
+        <span class="badge-dot"></span> Available for internships & roles
+      </div>
+
+      <div class="hero-avatar" data-aos="zoom-in" data-aos-delay="300">
+        <div class="avatar-ring"></div>
+        <div class="avatar-inner">
+          <span class="avatar-initials">AR</span>
+        </div>
+      </div>
+
+      <h1 class="hero-name" data-aos="fade-up" data-aos-delay="400">
+        Anuj Sharad<br /><span class="name-accent">Rotkar</span>
+      </h1>
+
+      <div class="hero-title" data-aos="fade-up" data-aos-delay="500">
+        <span class="static-text">I build </span>
+        <span id="typed-text" class="typed-highlight"></span>
+        <span class="cursor-blink">|</span>
+      </div>
+
+      <p class="hero-tagline" data-aos="fade-up" data-aos-delay="600">
+        ECE engineer at the intersection of <strong>IoT systems</strong>, <strong>data analytics</strong>, and <strong>design thinking</strong> — turning raw signals into real insight.
+      </p>
+
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="700">
+        <a href="#contact" class="btn btn-primary">Let's Connect <i class="fas fa-arrow-right"></i></a>
+        <a href="#" class="btn btn-ghost" id="download-resume"><i class="fas fa-download"></i> Resume</a>
+      </div>
+
+      <div class="hero-socials" data-aos="fade-up" data-aos-delay="800">
+        <a href="https://www.linkedin.com/in/anuj-rotkar" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/Prettysh1t" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="mailto:anujsharadrotkar@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+917208409668" aria-label="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">About</div>
+      <div class="about-grid">
+        <div class="about-left" data-aos="fade-right" data-aos-delay="100">
+          <h2 class="section-title">Engineer. Analyst.<br /><span class="accent">Creator.</span></h2>
+          <p class="about-summary">
+            Motivated Electrical &amp; Computer Engineering student at Pillai HOC College (Mumbai University) with a deep passion for embedded systems, IoT, and data-driven technologies. I build smart solutions — from ESP32-powered automation rigs to data dashboards — and lead creative work as Core Graphic Designer at GDG PHCET.
+          </p>
+          <p class="about-summary">
+            My work lives at the crossroads of hardware and software: I write Python to process sensor data, configure OpenWRT routers for embedded networking, and design the visual identity of the communities I belong to. I believe the best engineers are also great communicators.
+          </p>
+          <div class="about-stats">
+            <div class="stat-chip">
+              <span class="stat-num" data-target="2">0</span>+
+              <span class="stat-label">Projects built</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num" data-target="5">0</span>+
+              <span class="stat-label">Certifications</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-num" data-target="1">0</span>
+              <span class="stat-label">Internship</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-right" data-aos="fade-left" data-aos-delay="200">
+          <div class="about-card glass">
+            <div class="about-card-icon"><i class="fas fa-microchip"></i></div>
+            <h3>Embedded Systems</h3>
+            <p>ESP32, OpenWRT, C/C++ — building hardware that reacts intelligently to the real world.</p>
+          </div>
+          <div class="about-card glass">
+            <div class="about-card-icon"><i class="fas fa-chart-line"></i></div>
+            <h3>Data Analytics</h3>
+            <p>Python, Pandas, and visualization tools — transforming raw datasets into actionable insight.</p>
+          </div>
+          <div class="about-card glass">
+            <div class="about-card-icon"><i class="fas fa-pen-nib"></i></div>
+            <h3>Design &amp; Branding</h3>
+            <p>Figma, Illustrator, Canva — crafting visual identities and communicating ideas with clarity.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Skills</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Technical Arsenal</h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="100">
+          <div class="skill-group-header">
+            <i class="fas fa-code"></i> Programming
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Python</span>
+            <span class="skill-tag level-high">C/C++</span>
+            <span class="skill-tag level-mid">Data Interpretation</span>
+            <span class="skill-tag level-mid">Statistics</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="150">
+          <div class="skill-group-header">
+            <i class="fas fa-wifi"></i> Embedded &amp; IoT
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">ESP32</span>
+            <span class="skill-tag level-high">Embedded Systems</span>
+            <span class="skill-tag level-high">IoT</span>
+            <span class="skill-tag level-mid">OpenWRT</span>
+            <span class="skill-tag level-mid">Automation</span>
+            <span class="skill-tag level-low">Networking Basics</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="200">
+          <div class="skill-group-header">
+            <i class="fas fa-chart-bar"></i> Data &amp; Analytics
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Data Analytics</span>
+            <span class="skill-tag level-high">Data Preprocessing</span>
+            <span class="skill-tag level-mid">Pandas</span>
+            <span class="skill-tag level-mid">Excel</span>
+            <span class="skill-tag level-mid">Performance Analysis</span>
+            <span class="skill-tag level-low">Data Visualization</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="250">
+          <div class="skill-group-header">
+            <i class="fas fa-palette"></i> Design &amp; Tools
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Figma</span>
+            <span class="skill-tag level-high">Canva</span>
+            <span class="skill-tag level-mid">Adobe Illustrator</span>
+            <span class="skill-tag level-mid">Visual Storytelling</span>
+            <span class="skill-tag level-mid">Graphic Design</span>
+            <span class="skill-tag level-low">Basic AutoCAD</span>
+          </div>
+        </div>
+
+        <div class="skill-group" data-aos="fade-up" data-aos-delay="300">
+          <div class="skill-group-header">
+            <i class="fas fa-users"></i> Soft Skills
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag level-high">Leadership</span>
+            <span class="skill-tag level-high">Team Collaboration</span>
+            <span class="skill-tag level-high">Communication</span>
+            <span class="skill-tag level-mid">Problem Solving</span>
+            <span class="skill-tag level-mid">Creative Thinking</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Skill bars -->
+      <div class="skill-bars" data-aos="fade-up" data-aos-delay="100">
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Python &amp; Data Analytics</span><span class="skill-pct">80%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Embedded Systems / IoT</span><span class="skill-pct">75%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>C / C++</span><span class="skill-pct">65%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>Graphic Design &amp; Figma</span><span class="skill-pct">85%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-bar-item">
+          <div class="skill-bar-label"><span>OpenWRT / Networking</span><span class="skill-pct">60%</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EXPERIENCE ░░ -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Experience</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Where I've Worked</h2>
+
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card glass">
+            <div class="tl-header">
+              <div>
+                <span class="tl-role">Data Analytics Intern</span>
+                <span class="tl-company">Codec Technologies</span>
+              </div>
+              <span class="tl-date"><i class="fas fa-calendar-alt"></i> May – Jun 2026 · Online</span>
+            </div>
+            <p class="tl-desc">
+              Completed a one-month hybrid internship gaining hands-on experience in data analytics, preprocessing, visualization, and exploratory data analysis using real-world datasets.
+            </p>
+            <ul class="tl-bullets">
+              <li>Performed data cleaning, preprocessing, and analysis on structured datasets</li>
+              <li>Created visual reports and dashboards to identify trends and insights</li>
+              <li>Worked with Python, Pandas, Excel, and data visualization tools</li>
+              <li>Assisted in completing analytics projects and meeting project deadlines</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Python</span><span>Pandas</span><span>Excel</span><span>Data Visualization</span><span>EDA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+          <div class="timeline-dot timeline-dot-alt"></div>
+          <div class="timeline-card glass">
+            <div class="tl-header">
+              <div>
+                <span class="tl-role">Core Graphic Designer</span>
+                <span class="tl-company">GDG PHCET (Google Developer Group)</span>
+              </div>
+              <span class="tl-date"><i class="fas fa-calendar-alt"></i> 2024 – Present · Mumbai</span>
+            </div>
+            <p class="tl-desc">
+              Selected as Core Graphic Designer for the Google Developer Group chapter at PHCET, responsible for branding, visual communications, and community design assets.
+            </p>
+            <ul class="tl-bullets">
+              <li>Developed branding systems and visual identity for GDG PHCET events</li>
+              <li>Led design initiatives, building leadership and cross-functional teamwork skills</li>
+              <li>Created social media assets, event posters, and promotional materials</li>
+            </ul>
+            <div class="tl-tech">
+              <span>Figma</span><span>Canva</span><span>Adobe Illustrator</span><span>Branding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Projects</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Things I've Built</h2>
+
+      <div class="project-filters" data-aos="fade-up" data-aos-delay="100">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="iot">IoT</button>
+        <button class="filter-btn" data-filter="networking">Networking</button>
+        <button class="filter-btn" data-filter="data">Data</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card glass" data-category="iot" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-robot"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Prettysh1t" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">Smart IoT Automation System</h3>
+          <p class="project-desc">
+            An automation-based system leveraging ESP32 microcontrollers and IoT protocols to enable smart device communication and real-world sensor integration.
+          </p>
+          <ul class="project-features">
+            <li>Automated device control via ESP32 firmware</li>
+            <li>Sensor integration for real-world data capture</li>
+            <li>Smart communication between embedded devices</li>
+          </ul>
+          <div class="project-tags">
+            <span>ESP32</span><span>IoT</span><span>C/C++</span><span>Automation</span><span>Sensors</span>
+          </div>
+          <div class="project-outcome">
+            <i class="fas fa-bolt"></i> Demonstrated practical smart-home automation concepts
+          </div>
+        </div>
+
+        <div class="project-card glass" data-category="networking" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-card-top">
+            <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+            <div class="project-links">
+              <a href="https://github.com/Prettysh1t" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+          <h3 class="project-title">OpenWRT Networking Experiments</h3>
+          <p class="project-desc">
+            Hands-on exploration of embedded networking using OpenWRT — configuring, testing, and customizing routers for advanced routing and system optimization scenarios.
+          </p>
+          <ul class="project-features">
+            <li>Configured and customized OpenWRT router firmware</li>
+            <li>Implemented custom routing rules and network policies</li>
+            <li>Optimized system performance and embedded resource usage</li>
+          </ul>
+          <div class="project-tags">
+            <span>OpenWRT</span><span>Networking</span><span>Linux</span><span>Routing</span><span>Embedded</span>
+          </div>
+          <div class="project-outcome">
+            <i class="fas fa-bolt"></i> Gained deep practical expertise in embedded networking systems
+          </div>
+        </div>
+
+      </div>
+
+      <div class="projects-more" data-aos="fade-up">
+        <a href="https://github.com/Prettysh1t" target="_blank" class="btn btn-ghost">
+          <i class="fab fa-github"></i> See more on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EDUCATION ░░ -->
+  <section id="education">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Education</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Academic Background</h2>
+
+      <div class="edu-grid">
+
+        <div class="edu-card glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+          <div class="edu-body">
+            <span class="edu-status pursuing">Pursuing</span>
+            <h3>Bachelor of Engineering (B.E.)</h3>
+            <span class="edu-field">Electrical &amp; Computer Engineering</span>
+            <span class="edu-institution">Pillai HOC College of Engineering &amp; Technology, Mumbai University</span>
+            <span class="edu-date"><i class="fas fa-calendar"></i> Jun 2024 – May 2028</span>
+          </div>
+        </div>
+
+        <div class="edu-card glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="edu-icon"><i class="fas fa-school"></i></div>
+          <div class="edu-body">
+            <span class="edu-score">61.67%</span>
+            <h3>Higher Secondary Certificate (HSC)</h3>
+            <span class="edu-field">Science Stream</span>
+            <span class="edu-institution">C. K. Thakur Vidyalaya &amp; Jr. College, New Panvel</span>
+            <span class="edu-date"><i class="fas fa-calendar"></i> Aug 2022 – Feb 2024 · Mumbai</span>
+          </div>
+        </div>
+
+        <div class="edu-card glass" data-aos="fade-up" data-aos-delay="300">
+          <div class="edu-icon"><i class="fas fa-book-open"></i></div>
+          <div class="edu-body">
+            <span class="edu-score">79.20%</span>
+            <h3>Secondary School Certificate (SSC)</h3>
+            <span class="edu-field">General Education</span>
+            <span class="edu-institution">New English School, Kalamboli</span>
+            <span class="edu-date"><i class="fas fa-calendar"></i> Jun 2009 – May 2022 · Mumbai</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CERTIFICATIONS ░░ -->
+  <section id="certifications">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Certifications</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Credentials Earned</h2>
+
+      <div class="cert-grid">
+
+        <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="100">
+          <div class="cert-icon"><i class="fab fa-python"></i></div>
+          <h3>Python 3.4.3 Training</h3>
+          <span class="cert-org">IIT Bombay — Spoken Tutorial</span>
+          <div class="cert-badge">Verified</div>
+        </div>
+
+        <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="150">
+          <div class="cert-icon"><i class="fas fa-rupee-sign"></i></div>
+          <h3>Financial Literacy Course for Bharat</h3>
+          <span class="cert-org">Government of India Initiative</span>
+          <div class="cert-badge">Verified</div>
+        </div>
+
+        <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="200">
+          <div class="cert-icon"><i class="fas fa-gamepad"></i></div>
+          <h3>Software Engineering Job Simulation</h3>
+          <span class="cert-org">Electronic Arts (EA)</span>
+          <div class="cert-badge">Verified</div>
+        </div>
+
+        <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="250">
+          <div class="cert-icon"><i class="fas fa-chart-pie"></i></div>
+          <h3>Master in Business Analytics for Business Analyst</h3>
+          <span class="cert-org">Online Certification</span>
+          <div class="cert-badge">Verified</div>
+        </div>
+
+        <div class="cert-card glass" data-aos="zoom-in" data-aos-delay="300">
+          <div class="cert-icon"><i class="fas fa-university"></i></div>
+          <h3>Software Engineering Job Simulation</h3>
+          <span class="cert-org">Wells Fargo</span>
+          <div class="cert-badge">Verified</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ ACHIEVEMENTS ░░ -->
+  <section id="achievements">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Achievements</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Key Highlights</h2>
+
+      <div class="achievements-grid">
+        <div class="achievement-card glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="ach-icon"><i class="fas fa-star"></i></div>
+          <h3>Academic Excellence</h3>
+          <p>Built deep practical knowledge in embedded systems, IoT, and automation technologies through rigorous coursework and self-directed projects at Mumbai University.</p>
+        </div>
+        <div class="achievement-card glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="ach-icon"><i class="fas fa-users-cog"></i></div>
+          <h3>Leadership at GDG PHCET</h3>
+          <p>Selected as Core Graphic Designer for Google Developer Group PHCET — led branding, design systems, and visual communication for one of the college's most active tech communities.</p>
+        </div>
+        <div class="achievement-card glass" data-aos="fade-up" data-aos-delay="300">
+          <div class="ach-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Industry Simulations</h3>
+          <p>Completed software engineering job simulations at both Electronic Arts and Wells Fargo — bridging academic learning with real-world software engineering workflows and expectations.</p>
+        </div>
+        <div class="achievement-card glass" data-aos="fade-up" data-aos-delay="400">
+          <div class="ach-icon"><i class="fas fa-certificate"></i></div>
+          <h3>IIT Bombay Certified</h3>
+          <p>Earned Python programming certification through IIT Bombay's Spoken Tutorial program — one of India's most respected technical upskilling platforms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ WHY HIRE ME ░░ -->
+  <section id="why-hire">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Why Me</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">The Case for Anuj</h2>
+      <p class="section-subtitle" data-aos="fade-right" data-aos-delay="100">
+        What sets me apart isn't just a skill list — it's the combination of domains I bridge.
+      </p>
+
+      <div class="why-grid">
+
+        <div class="why-card glass" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-num">01</div>
+          <div class="why-icon"><i class="fas fa-layer-group"></i></div>
+          <h3>Hardware + Software Fluency</h3>
+          <p>I write firmware for ESP32 microcontrollers and Python data pipelines in the same week. Very few candidates can reason across both the hardware and software stack.</p>
+        </div>
+
+        <div class="why-card glass" data-aos="fade-up" data-aos-delay="150">
+          <div class="why-num">02</div>
+          <div class="why-icon"><i class="fas fa-paint-brush"></i></div>
+          <h3>Technical + Creative Range</h3>
+          <p>My design work at GDG PHCET means I can prototype a UI, communicate a concept clearly, and ship a polished deliverable — not just write code but present it well.</p>
+        </div>
+
+        <div class="why-card glass" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-num">03</div>
+          <div class="why-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Learn-Fast, Ship-Fast Mindset</h3>
+          <p>From OpenWRT experiments to data analytics internship projects — I pick up unfamiliar tools quickly, deliver on deadlines, and document what I build.</p>
+        </div>
+
+        <div class="why-card glass" data-aos="fade-up" data-aos-delay="250">
+          <div class="why-num">04</div>
+          <div class="why-icon"><i class="fas fa-handshake"></i></div>
+          <h3>Community Leadership</h3>
+          <p>Selected for a leadership role in one of campus's most active technical communities — I know how to work cross-functionally and drive projects to completion in a team.</p>
+        </div>
+
+      </div>
+
+      <div class="cta-banner glass" data-aos="zoom-in" data-aos-delay="100">
+        <div class="cta-text">
+          <h3>Looking for an intern or junior engineer?</h3>
+          <p>I'm actively seeking opportunities in data analytics, embedded systems, and IoT. Let's build something real.</p>
+        </div>
+        <a href="#contact" class="btn btn-primary">Start a conversation <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-eyebrow" data-aos="fade-right">Contact</div>
+      <h2 class="section-title" data-aos="fade-right" data-aos-delay="50">Get In Touch</h2>
+
+      <div class="contact-grid">
+        <div class="contact-info" data-aos="fade-right" data-aos-delay="100">
+          <p class="contact-intro">Whether you have an opportunity, a project idea, or just want to connect — I read every message and reply to everyone.</p>
+
+          <div class="contact-items">
+            <div class="contact-item" data-copy="anujsharadrotkar@gmail.com">
+              <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">anujsharadrotkar@gmail.com</span>
+              </div>
+              <button class="copy-btn" aria-label="Copy email"><i class="fas fa-copy"></i></button>
+            </div>
+
+            <div class="contact-item" data-copy="+917208409668">
+              <div class="contact-item-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">+91 7208409668</span>
+              </div>
+              <button class="copy-btn" aria-label="Copy phone"><i class="fas fa-copy"></i></button>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <span class="contact-item-label">Location</span>
+                <span class="contact-item-value">Kamothe, Panvel, Maharashtra, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/anuj-rotkar" target="_blank" class="social-pill"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+            <a href="https://github.com/Prettysh1t" target="_blank" class="social-pill"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+
+        <form class="contact-form glass" id="contact-form" data-aos="fade-left" data-aos-delay="100">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me more..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            Send Message <i class="fas fa-paper-plane"></i>
+          </button>
+          <div id="form-status" class="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="footer-logo">Anuj<span class="accent">.</span></span>
+          <p>ECE Engineer · Data Analyst · Designer<br />Based in Mumbai, India.</p>
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/anuj-rotkar" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/Prettysh1t" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="mailto:anujsharadrotkar@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <a href="mailto:anujsharadrotkar@gmail.com">anujsharadrotkar@gmail.com</a>
+          <a href="tel:+917208409668">+91 7208409668</a>
+          <span>Kamothe, Panvel, Maharashtra</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Anuj Sharad Rotkar. All rights reserved.</span>
+        <span>Built with <i class="fas fa-heart" style="color:var(--accent)"></i> and a lot of Python</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Copy toast -->
+  <div id="copy-toast">Copied to clipboard!</div>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
